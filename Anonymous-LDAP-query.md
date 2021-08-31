@@ -1,0 +1,28 @@
+### Getting naming contexts
+```bash
+ldapsearch -h 10.10.10.100 -x -s base namingcontexts
+```
+```bash
+# extended LDIF
+#
+# LDAPv3
+# base <> (default) with scope baseObject
+# filter: (objectclass=*)
+# requesting: namingcontexts 
+#
+#
+dn:
+namingcontexts: DC=change,DC=me
+namingcontexts: CN=Configuration,DC=change,DC=me
+namingcontexts: CN=Schema,CN=Configuration,DC=change,DC=me
+namingcontexts: DC=DomainDnsZones,DC=change,DC=me
+namingcontexts: DC=ForestDnsZones,DC=change,DC=me
+
+# search result
+search: 2
+result: 0 Success
+
+# numResponses: 2
+# numEntries: 1
+
+```
