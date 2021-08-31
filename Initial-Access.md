@@ -1,3 +1,4 @@
+## Anonymous LDAP query
 ### Getting naming contexts
 ```bash
 ldapsearch -h 10.10.10.100 -x -s base namingcontexts
