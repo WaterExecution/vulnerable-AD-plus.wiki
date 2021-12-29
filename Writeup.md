@@ -214,10 +214,10 @@ e0ab5f1ab113976aeb9445f8fb2fdbf255ae59fd8ef4333a269b4771acd3
 67a9799783e8a742fdb:mike
 ```
 > http_svc: mike
-
+# Privilege Escalation
 ## DCSync
 
-### Recon:
+### Recon
 > Using Powerview with our initial access, accounts with directory replication rights can be found, in order to DCsync. 
 > However to gain access to those accounts, some form of privilege escalation is needed, which BloodHound will help to find.
 
