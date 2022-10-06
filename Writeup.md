@@ -115,7 +115,7 @@ sAMAccountName: gavrielle.guinna
 > Create a password list.
 ```
 echo "change" >> potential.txt
-hashcat -a 6 potential.txt ?d?d?d --force --stdout > password.txt
+hashcat -a 6 potential.txt "?d?d?d" --force --stdout > password.txt
 ```
 > Using crackmapexec, you can bruteforce either accounts using a password list.
 
